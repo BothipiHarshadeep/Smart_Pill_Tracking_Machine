@@ -52,7 +52,7 @@ The hardware components are interfaced with the Arduino Uno. The programmed syst
 
 ## 8. Results and Output
 ### Output Display
-![Output Display Setup](Images/Output_Display.jpeg)
+![Output Display Setup]"C:\Users\harshadeep\OneDrive\Pictures\Camera Roll\Output_Display.jpeg"
 
 ## 9. Future Improvements
 - Multiple medication schedules.
