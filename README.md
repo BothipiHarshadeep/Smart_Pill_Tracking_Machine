@@ -51,8 +51,22 @@ The Arduino Uno acts as the main controller and coordinates the RTC module, LCD,
 The hardware components are interfaced with the Arduino Uno. The programmed system monitors the medication schedule and controls the alert and dispensing operations.
 
 ## 8. Results and Output
-### Output Display
-![Output Display Setup]"C:\Users\harshadeep\OneDrive\Pictures\Camera Roll\Output_Display.jpeg"
+
+The system displays real-time medication reminders and tracks medicine-taking events using the IR sensor.
+
+### Serial Monitor Output
+
+The output demonstrates:
+- Medicine-taking detection through the IR sensor.
+- Tracking of the number of medicine-taking events.
+- Display of the configured medication interval.
+- Repeated medication reminders.
+
+### Observed Output
+
+![Serial Monitor Output](Images/Output_Display.webp.jpeg)
+
+The displayed output shows two medicine-taking detection events and the corresponding tracking information.
 
 ## 9. Future Improvements
 - Multiple medication schedules.
