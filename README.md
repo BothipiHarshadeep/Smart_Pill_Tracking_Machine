@@ -70,13 +70,13 @@ The hardware components are interfaced with the Arduino Uno. The programmed syst
 ## 11. Project Gallery
 
 ### Hardware Setup
-![Hardware Setup](Images/hardware_setup.jpeg)
+![Hardware Setup](Images/Hardware_Setup.jpeg)
 
 ### Project Model
-![Project Model](Images/project_model.png)
+![Project Model](Images/Project_Model.png)
 
 ### Circuit Diagram
-![Circuit Diagram](Circuit_Diagram/circuit_diagram.png)
+![Circuit Diagram](Circuit_Diagram/sptm_blockdiagram.png)
 
 ## 12. Repository Structure
 
