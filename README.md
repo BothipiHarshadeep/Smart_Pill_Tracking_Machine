@@ -51,7 +51,8 @@ The Arduino Uno acts as the main controller and coordinates the RTC module, LCD,
 The hardware components are interfaced with the Arduino Uno. The programmed system monitors the medication schedule and controls the alert and dispensing operations.
 
 ## 8. Results and Output
-Project photographs and demonstration results will be added here.
+### Output Display
+![Output Display Setup](Images/output.jpeg)
 
 ## 9. Future Improvements
 - Multiple medication schedules.
@@ -65,3 +66,33 @@ Project photographs and demonstration results will be added here.
 - Sensor and actuator interfacing.
 - Embedded system development.
 - Automation of a practical application.
+
+## 11. Project Gallery
+
+### Hardware Setup
+![Hardware Setup](Images/hardware_setup.jpeg)
+
+### Project Model
+![Project Model](Images/project_model.png)
+
+### Circuit Diagram
+![Circuit Diagram](Circuit_Diagram/circuit_diagram.png)
+
+## 12. Repository Structure
+
+```text
+smart-pill-tracking-machine/
+├── README.md
+├── Code/
+│   ├── README.md
+│   └── smart_pill_tracking.ino
+├── Circuit_Diagram/
+│   ├── README.md
+│   └── circuit_diagram.png
+├── Images/
+│   ├── README.md
+│   ├── hardware_setup.png
+│   └── project_model.png
+└── Documentation/
+    ├── README.md
+    └── project_report.pdf
